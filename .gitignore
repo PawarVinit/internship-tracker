@@ -1,0 +1,9 @@
+.env
+.DS_Store
+.vscode/
+uploads/*
+!uploads/.gitkeep
+
+# Local database files
+*.sql
+*.sqlite
